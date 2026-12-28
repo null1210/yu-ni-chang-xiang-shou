@@ -1,0 +1,12 @@
+26.3 Fabric 联机整合包 · 分发包校验信息
+构建日期：2026-12-28 11:07:28
+文件名：26.3-fabric-联机整合包-20261228.mrpack
+格式：Modrinth .mrpack（formatVersion 1，overrides 自包含）
+Minecraft：26.3
+Fabric Loader：0.20.1
+模组：369 个（environment=*: 272，environment=client: 97）
+包大小：813494410 字节（775.81 MiB）
+SHA-256：7fc27f41ce712ad64f41f80209f40b128dc7096d628c77ae918010a4591cacff
+包含：mods、config、options.txt（完整按键配置）、resourcepacks、shaderpacks、data/serilum、bivrik、oneconfig
+不包含：saves 地图存档、日志、崩溃报告、备份目录、缓存、地图/投影/皮肤个人数据、个人路径
+验证边界：仅静态校验，未启动游戏，未做 Axolotl 导入实测与双机联机实测。
