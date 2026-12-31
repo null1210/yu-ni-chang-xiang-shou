@@ -1,13 +1,13 @@
-与你长相守 26.3 Fabric 联机整合包 · 分发包校验信息（v1.0.1）
-构建日期：2026-12-31 09:36:56
-文件名：与你长相守-26.3-Fabric-v1.0.1.mrpack
+与你长相守 26.3 Fabric 联机整合包 · 分发包校验信息（v1.0.2）
+构建日期：2026-12-31 17:22:51
+文件名：与你长相守-26.3-Fabric-v1.0.2.mrpack
 格式：Modrinth .mrpack（formatVersion 1，overrides 自包含）
 Minecraft：26.3
 Fabric Loader：0.20.1
 模组：368 个（environment=*: 271，environment=client: 97）
-变更：移除 Grand Teleport 电影传送（grand-teleport-26.3-build252.jar）；ModAtlas 升级至 1.0.24（372 条指南，覆盖当前 368 个 JAR）
-包大小：812375375 字节（774.74 MiB）
-SHA-256：4aa6505a93c5319a79450a5024595bf88594308e5f86f1a94803e2bd4b6d91cd
+变更：补全 11 个命名空间 1641 条中文翻译（资源包 模组汉化包-自动生成.zip）；DragonForge 2.0.5 硬编码工具提示、115 条修饰符名称/描述、锻造台界面与提示中文化；Dochi Minigames 0.1.8 牌桌配置界面显示中文游戏名称（不再显示 xxx.json 文件名）；继续不含 Grand Teleport
+包大小：812435652 字节（774.80 MiB）
+SHA-256：65b1564da402c207a3cad7638e522202f6a1abccd6691ce6d8a19a155687d206
 包含：mods、config、options.txt（完整按键配置）、resourcepacks、shaderpacks、data/serilum、bivrik、oneconfig
 不包含：saves 地图存档、日志、崩溃报告、备份目录、缓存、地图/投影/皮肤个人数据、个人路径
 验证边界：仅静态校验，未启动游戏，未做 Axolotl 导入实测与双机联机实测。
