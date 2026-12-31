@@ -2,20 +2,19 @@
 
 Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 个模组**，包含完整游戏配置、按键配置、资源包与光影，不含地图存档。
 
-## 直接下载（v1.0.2）
+## 直接下载（v1.0.3）
 
-### [YuNiChangXiangShou-26.3-Fabric-v1.0.2.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.2/YuNiChangXiangShou-26.3-Fabric-v1.0.2.mrpack)
+### [YuNiChangXiangShou-26.3-Fabric-v1.0.3.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.3/YuNiChangXiangShou-26.3-Fabric-v1.0.3.mrpack)
 
-- 文件大小：812435652 字节（774.80 MiB）
-- SHA-256：`65b1564da402c207a3cad7638e522202f6a1abccd6691ce6d8a19a155687d206`
+- 文件大小：812435444 字节（774.80 MiB）
+- SHA-256：`2ed281ec5e08e27b6c31b25cf75dd969fc2921f2715516e80cf465398aeace20`
 
 > 下载链接指向 GitHub Release 的 `.mrpack` 文件；把下载的文件拖进 Axolotl 即可导入为实例。
 
-## v1.0.2 变更
+## v1.0.3 变更
 
-- **补全模组汉化**：11 个命名空间共 1641 条缺失翻译，覆盖 ImmersiveVFX、Tactile、WIGO、Immersive Particles、Immersive Hotbar、Immersive Cozy、Immersive Level Up、Immersive Storms、Timm、Sodium Extra、Immersive Paintings。
-- **DragonForge 中文化**：装备工具提示、115 条修饰符名称与说明、抛光剂与槽位核心提示、龙颅锻造台界面与状态提示不再显示英文。
-- **Dochi Minigames 游戏桌修复**：牌桌配置列表显示中文游戏名（记忆翻牌、抓娃娃机、打地鼠等），界面标题与搜索框不再提 JSON。
+- **修复进世界渲染崩溃**：Immersive Storms 的 Subtle Effects 兼容层仍引用旧包名，已改为新版 `einstein.subtle_effects.util`，解决 `NoClassDefFoundError`。
+- 其余内容与 v1.0.2 一致：11 个命名空间 1641 条汉化、DragonForge 中文化与 Dochi 小游戏牌桌中文游戏名。
 - 模组保持 **368** 个（97 个仅客户端，271 个通用）；仍不含 Grand Teleport；任务书与 256 条按键配置保留。
 
 ## 联机方式
@@ -38,4 +37,4 @@ Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 �
 
 - [朋友安装与联机说明](朋友安装与联机说明.md)
 - [分发包校验信息](分发包校验信息.txt)
-- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.2)
+- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.3)
