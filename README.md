@@ -2,21 +2,21 @@
 
 Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 个模组**，包含完整游戏配置、按键配置、资源包与光影，不含地图存档。
 
-## 直接下载（v1.0.1）
+## 直接下载（v1.0.2）
 
-### [YuNiChangXiangShou-26.3-Fabric-v1.0.1.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.1/YuNiChangXiangShou-26.3-Fabric-v1.0.1.mrpack)
+### [YuNiChangXiangShou-26.3-Fabric-v1.0.2.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.2/YuNiChangXiangShou-26.3-Fabric-v1.0.2.mrpack)
 
-- 文件大小：812375375 字节（774.74 MiB）
-- SHA-256：`4aa6505a93c5319a79450a5024595bf88594308e5f86f1a94803e2bd4b6d91cd`
+- 文件大小：812435652 字节（774.80 MiB）
+- SHA-256：`65b1564da402c207a3cad7638e522202f6a1abccd6691ce6d8a19a155687d206`
 
 > 下载链接指向 GitHub Release 的 `.mrpack` 文件；把下载的文件拖进 Axolotl 即可导入为实例。
 
-## v1.0.1 变更
+## v1.0.2 变更
 
-- 移除 **Grand Teleport 电影传送**，使用 `/tp`、`/teleport` 时不再播放镜头过渡。
-- 模组数从 369 调整为 **368**（97 个仅客户端，271 个通用）。
-- ModAtlas 升级到 **1.0.24**：372 条指南，覆盖当前 368 个模组 JAR。
-- 任务书保持 116 章 / 1000 个任务；完整配置与 256 条按键配置保留。
+- **补全模组汉化**：11 个命名空间共 1641 条缺失翻译，覆盖 ImmersiveVFX、Tactile、WIGO、Immersive Particles、Immersive Hotbar、Immersive Cozy、Immersive Level Up、Immersive Storms、Timm、Sodium Extra、Immersive Paintings。
+- **DragonForge 中文化**：装备工具提示、115 条修饰符名称与说明、抛光剂与槽位核心提示、龙颅锻造台界面与状态提示不再显示英文。
+- **Dochi Minigames 游戏桌修复**：牌桌配置列表显示中文游戏名（记忆翻牌、抓娃娃机、打地鼠等），界面标题与搜索框不再提 JSON。
+- 模组保持 **368** 个（97 个仅客户端，271 个通用）；仍不含 Grand Teleport；任务书与 256 条按键配置保留。
 
 ## 联机方式
 
@@ -29,13 +29,13 @@ Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 �
 ## 包内内容
 
 - 368 个模组（97 个仅客户端，271 个通用）
-- 完整 `config/`（任务书、Beginner's Delight 配置、Order Up!、Iris 光影配置、FancyMenu、Titlescape 等）
+- 完整 `config/`（任务书、Beginner's Delight、Dochi 小游戏配置、Order Up!、Iris 光影配置、FancyMenu、Titlescape 等）
 - `options.txt`（256 条按键配置）
-- `resourcepacks/`（24 个文件）与 `shaderpacks/`（含 `Derivative Main d24.4.4.zip` 等）
+- `resourcepacks/` 与 `shaderpacks/`（含 `Derivative Main d24.4.4.zip` 等）
 - `data/serilum/`、`bivrik/`、`oneconfig/`
 
 ## 文档
 
 - [朋友安装与联机说明](朋友安装与联机说明.md)
 - [分发包校验信息](分发包校验信息.txt)
-- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.1)
+- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.2)
