@@ -2,19 +2,19 @@
 
 Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 个模组**，包含完整游戏配置、按键配置、资源包与光影，不含地图存档。
 
-## 直接下载（v1.0.4）
+## 直接下载（v1.0.5）
 
-### [YuNiChangXiangShou-26.3-Fabric-v1.0.4.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.4/YuNiChangXiangShou-26.3-Fabric-v1.0.4.mrpack)
+### [YuNiChangXiangShou-26.3-Fabric-v1.0.5.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.5/YuNiChangXiangShou-26.3-Fabric-v1.0.5.mrpack)
 
-- 文件大小：811986287 字节（774.37 MiB）
-- SHA-256：`3a6d2e384d3f0e5bf42da5be339cb036758ec9d66be2d922ab7c83e15566b20a`
+- 文件大小：811986349 字节（774.37 MiB）
+- SHA-256：`ba01847241eac8931f2d8c5182417c46195d2d473865d71d554f5cffed7ba903`
 
 > 下载链接指向 GitHub Release 的 `.mrpack` 文件；把下载的文件拖进 Axolotl 即可导入为实例。
 
-## v1.0.4 变更
+## v1.0.5 变更
 
-- **调柔天空与阳光**：Derivative 光影的天空底图亮度降到 70%，云层光照降低，太阳圆盘亮度上限 10000→1200，泛光强度降到 30% 并关闭泛光雾。
-- 其余内容与 v1.0.3 一致：Immersive Storms 崩溃修复、11 个命名空间 1641 条汉化、DragonForge 中文化与 Dochi 小游戏牌桌中文游戏名。
+- **修复 HUD 与物品图标消失**：关闭 Immersive Cozy 的自动隐藏 HUD（发呆、看雨、坐船、篝火、听唱片、农田、熔炉、钓鱼等触发）和 H 键切换。
+- 其余内容与 v1.0.4 一致：Derivative 光影天空与阳光调柔、Immersive Storms 崩溃修复、11 个命名空间 1641 条汉化、DragonForge 中文化与 Dochi 小游戏牌桌中文游戏名。
 - 模组保持 **368** 个（97 个仅客户端，271 个通用）；仍不含 Grand Teleport；任务书与 256 条按键配置保留。
 
 ## 联机方式
@@ -37,4 +37,4 @@ Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 �
 
 - [朋友安装与联机说明](朋友安装与联机说明.md)
 - [分发包校验信息](分发包校验信息.txt)
-- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.4)
+- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.5)
