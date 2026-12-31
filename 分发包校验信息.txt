@@ -1,13 +1,13 @@
-与你长相守 26.3 Fabric 联机整合包 · 分发包校验信息（v1.0.6）
-构建日期：2026-12-31 21:23:46
-文件名：与你长相守-26.3-Fabric-v1.0.6.mrpack
+与你长相守 26.3 Fabric 联机整合包 · 分发包校验信息（v1.0.7）
+构建日期：2026-12-31 21:39:24
+文件名：与你长相守-26.3-Fabric-v1.0.7.mrpack
 格式：Modrinth .mrpack（formatVersion 1，overrides 自包含）
 Minecraft：26.3
 Fabric Loader：0.20.1
 模组：368 个（environment=*: 271，environment=client: 97）
-变更：补全 11 个命名空间 1641 条中文翻译（资源包 模组汉化包-自动生成.zip）；DragonForge 2.0.5 硬编码工具提示、115 条修饰符名称/描述、锻造台界面与提示中文化；Dochi Minigames 0.1.8 牌桌配置界面显示中文游戏名称（不再显示 xxx.json 文件名）；修复 Immersive Storms 1.8.1 兼容混入仍引用 Subtle Effects 旧包名 einstein.subtle_effects.util.accesssors 导致进入世界渲染时 NoClassDefFoundError 崩溃，已改为新版 einstein.subtle_effects.util；调柔 Derivative 光影：天空底图 20.0→14.0、太阳圆盘上限 1e4→1200、BLOOM_AMOUNT=0.3、BLOOMY_FOG=false、雨/晴云层光照降低（雨 0.3→0.1、晴 1.0→0.7）；Gourmand 1.1.1 拆分食物/生命上限攻击修饰符并强制同步（修复重进世界后 HUD 档位/攻击展示不同步）；继续不含 Grand Teleport
-包大小：811986066 字节（774.37 MiB）
-SHA-256：3ff63d341928b669078b15a49b6a23daafc534de73f669056776a5f868c54602
+变更：补全 11 个命名空间 1641 条中文翻译（资源包 模组汉化包-自动生成.zip）；DragonForge 2.0.5 硬编码工具提示、115 条修饰符名称/描述、锻造台界面与提示中文化；Dochi Minigames 0.1.8 牌桌配置界面显示中文游戏名称（不再显示 xxx.json 文件名）；修复 Immersive Storms 1.8.1 兼容混入仍引用 Subtle Effects 旧包名 einstein.subtle_effects.util.accesssors 导致进入世界渲染时 NoClassDefFoundError 崩溃，已改为新版 einstein.subtle_effects.util；调柔 Derivative 光影：天空底图 20.0→14.0、太阳圆盘上限 1e4→1200、BLOOM_AMOUNT=0.3、BLOOMY_FOG=false、雨/晴云层光照降低（雨 0.3→0.1、晴 1.0→0.7）；Gourmand 1.1.1 拆分食物/生命上限攻击修饰符并强制同步（修复重进世界后 HUD 档位/攻击展示不同步）；AppleSkin 3.0.10 客户端 HUD 饱和度条改为按老饕动态饱和度上限比例绘制、食物预览上限同步（原版 20 封顶不再写死，老饕 55 上限时饱和度条可完整反映 0–55）；继续不含 Grand Teleport
+包大小：811984819 字节（774.37 MiB）
+SHA-256：1b0dbe15b2e082c58b939834d3b454fb062f77d9df02b4e53622efe15410f02b
 包含：mods、config、options.txt（完整按键配置）、resourcepacks、shaderpacks、data/serilum、bivrik、oneconfig
 不包含：saves 地图存档、日志、崩溃报告、备份目录、缓存、地图/投影/皮肤个人数据、个人路径
 验证边界：仅静态校验，未启动游戏，未做 Axolotl 导入实测与双机联机实测。
