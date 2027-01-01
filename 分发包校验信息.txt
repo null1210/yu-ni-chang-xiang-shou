@@ -1,13 +1,13 @@
-与你长相守 26.3 Fabric 联机整合包 · 分发包校验信息（v1.0.9）
-构建日期：2027-01-01 11:12:16
-文件名：与你长相守-26.3-Fabric-v1.0.9.mrpack
+与你长相守 26.3 Fabric 联机整合包 · 分发包校验信息（v1.1.0）
+构建日期：2027-01-01 14:03:16
+文件名：与你长相守-26.3-Fabric-v1.1.0.mrpack
 格式：Modrinth .mrpack（formatVersion 1，overrides 自包含）
 Minecraft：26.3
 Fabric Loader：0.20.1
-模组：365 个（environment=*: 272，environment=client: 93）
-变更：按农场经营闭环改造整合包——删除 Dochi 小游戏、ArcadeGift、Blockverse 等 18 个小游戏与重叠链路模组（PowerGrid、Create Diesel Generators、Kitchen Plus、Infused Mobs、Hostile Captains、EnhanceM、Hostile Mobs Improve Over Time、AsyncParticles、Smart Particles、Punchy Studio、AddonsLib、MaLiLib、EMF Compat Core、XPlus Autofish、Inventory Management），Balm 更新到 26.3.0.4；新增 15 个模组：Tom's Simple Storage、Farming for Blockheads、Serene Seasons、SeasonHud、Forge Config API Port、Brewin' And Chewin'、Brewing Tea Tales、Stardew Fishing、Teleport Player Assist、Nature's Compass、Explorer's Compass、Trinkets Updated、Nameless Trinkets、Macaw's Furniture、Inventory Profiles Next（libIPN 为前置），共 365 个模组；任务书重建为 8 章主线 69 个任务（新增「农场与出货」「探索与补给」）和 8 类 121 个收集小章节，共 129 章 1110 个任务，收集线改为完成对应主线节点后解锁；ModAtlas 更新到 1.0.25，369 条指南覆盖全部 365 个模组 JAR；保留 v1.0.8 老饕 x 倍档位 HUD 修复、AppleSkin 原版、v1.0.5 关闭 Immersive Cozy 自动隐藏 HUD、v1.0.4 Derivative 光影天空阳光调柔、v1.0.3 Immersive Storms 渲染崩溃修复与前期汉化；继续不含 Grand Teleport
-包大小：814650300 字节（776.91 MiB）
-SHA-256：2cff57eda35bb10f722b5a5a053e738a058d4ea5f0bd98712a67c2d6192e93c8
+模组：367 个（environment=*: 274，environment=client: 93）
+变更：新增地契系统（building-deeds 1.0.0，70 张建筑蓝图，虚影预览、旋转镜像、Shift/Ctrl+滚轮调整位置、Shift+右键放置、潜行+右键整体收回）与星露谷经济（stardew-economy 1.0.0，星之币钱包、8 页 354 项商店、出货箱 342 项收购价、新玩家起始 100 币）；ModAtlas 更新到 1.0.26，371 条指南覆盖全部模组 JAR；任务书重建为 131 章 1112 个任务（157 个模组：79 物品 + 78 玩法，9159 件物品，878 段物品流程，78 个玩法任务，1230 条材料奖励）；保留此前农场闭环改造、光影调柔、HUD 修复等全部既有调整。
+包大小：815155691 字节（777.39 MiB）
+SHA-256：a5de3e00af8abbd092f6529217c5a5c9c3c7ceb10b4fee8d03775e2a35079885
 包含：mods、config、options.txt（完整按键配置）、resourcepacks、shaderpacks、data/serilum、bivrik、oneconfig
 不包含：saves 地图存档、日志、崩溃报告、备份目录、缓存、地图/投影/皮肤个人数据、个人路径
 验证边界：仅静态校验，未启动游戏，未做 Axolotl 导入实测与双机联机实测。
