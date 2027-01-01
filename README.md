@@ -2,19 +2,19 @@
 
 Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 个模组**，包含完整游戏配置、按键配置、资源包与光影，不含地图存档。
 
-## 直接下载（v1.0.7）
+## 直接下载（v1.0.8）
 
-### [YuNiChangXiangShou-26.3-Fabric-v1.0.7.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.7/YuNiChangXiangShou-26.3-Fabric-v1.0.7.mrpack)
+### [YuNiChangXiangShou-26.3-Fabric-v1.0.8.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.0.8/YuNiChangXiangShou-26.3-Fabric-v1.0.8.mrpack)
 
-- 文件大小：811984819 字节（774.37 MiB）
-- SHA-256：`1b0dbe15b2e082c58b939834d3b454fb062f77d9df02b4e53622efe15410f02b`
+- 文件大小：811986118 字节（774.37 MiB）
+- SHA-256：`1e8e12c8f144a582c371f29e43941159beaaa3f113b6d5046f2a729e655271e4`
 
 > 下载链接指向 GitHub Release 的 `.mrpack` 文件；把下载的文件拖进 Axolotl 即可导入为实例。
 
-## v1.0.7 变更
+## v1.0.8 变更
 
-- **适配 AppleSkin 苹果皮饱和度条上限**：老饕把饱和度上限提高到 55 后，苹果皮的饱和度 HUD 条和食物预览不再写死 20 封顶，改为按当前饱和度上限等比例显示。
-- **保留老饕饱和度上限/HUD 档位同步修复**：Gourmand 1.1.1 拆分食物加成与生命上限加成两个修饰符并强制同步，重进世界后 HUD 档位和攻击加成正常。
+- **修复老饕（Gourmand）饥饿条右侧 x 倍档位标签不同步**：饱和度上限提高后显示 `x2`/`x3` 的 HUD 标签在重进世界、吃新食物和生命上限变化时不再错乱或跳动。
+- **AppleSkin 恢复原版**：撤回 v1.0.7 的误改，保持 AppleSkin 3.0.10 原版。
 - 其余内容与 v1.0.5 一致：关闭 Immersive Cozy 自动隐藏 HUD、Derivative 光影天空与阳光调柔、Immersive Storms 崩溃修复、11 个命名空间 1641 条汉化、DragonForge 中文化与 Dochi 小游戏牌桌中文游戏名。
 - 模组保持 **368** 个（97 个仅客户端，271 个通用）；仍不含 Grand Teleport；任务书与 256 条按键配置保留。
 
@@ -38,4 +38,4 @@ Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**368 �
 
 - [朋友安装与联机说明](朋友安装与联机说明.md)
 - [分发包校验信息](分发包校验信息.txt)
-- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.7)
+- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.0.8)
