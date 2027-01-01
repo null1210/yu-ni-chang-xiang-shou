@@ -2,17 +2,19 @@
 
 Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**367 个模组**，包含完整游戏配置、按键配置、资源包与光影，不含地图存档。
 
-## 直接下载（v1.1.0）
+## 直接下载（v1.1.1）
 
-### [YuNiChangXiangShou-26.3-Fabric-v1.1.0.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.1.0/YuNiChangXiangShou-26.3-Fabric-v1.1.0.mrpack)
+### [YuNiChangXiangShou-26.3-Fabric-v1.1.1.mrpack](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/download/v1.1.1/YuNiChangXiangShou-26.3-Fabric-v1.1.1.mrpack)
 
-- 文件大小：815155691 字节（777.39 MiB）
-- SHA-256：`a5de3e00af8abbd092f6529217c5a5c9c3c7ceb10b4fee8d03775e2a35079885`
+- 文件大小：815155735 字节（777.39 MiB）
+- SHA-256：`ade0b4bdcaa95757c6711ddf1f9875a8fa4ddeb29ff689f7b667e882306adbe1`
 
 > 下载链接指向 GitHub Release 的 `.mrpack` 文件；把下载的文件拖进 Axolotl 即可导入为实例。
 
-## v1.1.0 变更
+## v1.1.1 变更
 
+- **启动修复**：修复 `building-deeds-1.0.0.jar` 的 `fabric.mod.json` 缺少 `schemaVersion` 导致 Fabric Loader 启动报 `Incompatible mods found`。
+- **默认低配设置**：Mellow v3.5.1 光影、阴影距离 8 格，关闭 Immersive VFX 额外云雾/星点/泡沫和 Inventory/Item 粒子，帧数上限 165、垂直同步关。
 - **地契系统**：70 张建筑蓝图，虚影预览、`]` 旋转、`[` 镜像、Shift/Ctrl+滚轮调整位置、Shift+右键放置、潜行+右键整体收回；`/buildingdeed list` 查看蓝图。
 - **星露谷经济**：星之币钱包，`J` 打开商店，8 页 354 项商品，出货箱 342 项收购价，新玩家起始 100 币；`/stardew help` 查看全部经济指令。
 - **任务书**：131 章 / 1112 个任务，主线 8 章 69 个任务，8 类收集线 123 个小章节；覆盖 157 个模组、9159 件物品、78 个玩法任务，材料奖励 1230 条。
@@ -39,4 +41,4 @@ Minecraft **26.3** / Fabric Loader **0.20.1** 联机客户端整合包，**367 �
 
 - [朋友安装与联机说明](朋友安装与联机说明.md)
 - [分发包校验信息](分发包校验信息.txt)
-- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.1.0)
+- [GitHub Release](https://github.com/null1210/yu-ni-chang-xiang-shou/releases/tag/v1.1.1)
